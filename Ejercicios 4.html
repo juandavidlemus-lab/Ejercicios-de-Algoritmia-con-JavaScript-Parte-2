@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4 - Ocurrencias</title>
+</head>
+<body>
+  <script>
+    function contarOcurrencias(arreglo, valorBuscado) {
+      let contador = 0;
+
+      for (const elemento of arreglo) {
+        if (elemento === valorBuscado) {
+          contador++;
+        }
+      }
+
+      return contador;
+    }
+
+    console.log(contarOcurrencias([1, 2, 3, 2, 2, 5], 2));    // 3
+    console.log(contarOcurrencias(["a", "b", "a", "c"], "a")); // 2
+    console.log(contarOcurrencias([1, 2, 3], 9));              // 0
+  </script>
+</body>
+</html>
